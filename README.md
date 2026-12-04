@@ -244,13 +244,15 @@ Prueba extra: cambien **Quieres Vivir con Roomies** a `No`. Compatibilidad con R
 
 ## Capturas
 <!-- Suban las imágenes a capturas/ y enlácenlas desde aquí con rutas relativas, por ejemplo ![App en ejecución](capturas/demo.png). Usen datos de prueba. -->
-Prueba con datos de ejemplo: Cali, cerca a Univalle Meléndez, apartaestudio, 800.000 COP, bus, roomies "Me da igual".
+![Entradas](capturas/entradas.png)
 
-![Entradas del perfil del usuario](capturas/entradas.png)
-![Recomendador Top 3: ninguna vivienda cumple todo y sugiere qué flexibilizar](capturas/recomendador.png)
-![Distancia y Trayecto con enlace de Google Maps](capturas/distancia.png)
-![Compatibilidad con roomies de la vivienda H06](capturas/compatibilidad.png)
-![Borrador del Acuerdo de Convivencia](capturas/acuerdo.png)
+![Recomendador Top 3](capturas/recomendador.png)
+
+![Distancia y Trayecto](capturas/distancia.png)
+
+![Compatibilidad con Roomies](capturas/compatibilidad.png)
+
+![Acuerdo de Convivencia](capturas/acuerdo.png)
 
 ## Siguiente paso
 <!-- Escriban una mejora concreta que harían después del evento. -->
