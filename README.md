@@ -3,7 +3,6 @@
 <!-- Editen esta ficha en GitHub. Conserven los títulos y su orden. En cada sección reemplacen el marcador por su respuesta. -->
 
 ## Equipo
-<!-- Escriban el mismo nombre que pondrán en el formulario. -->
 Habita
 
 ## Integrantes
@@ -14,11 +13,9 @@ Sebastian Cardona — 2459714
 Juan David Turriago — 2477182
 
 ## App en PartyRock
-<!-- Peguen la URL pública que copiaron al compartir la app. -->
 [Habita: Vivienda y Convivencia en Colombia](https://partyrock.aws/u/JavierRR/a9aQZKF8QnT1/Habita%3A-Vivienda-y-Convivencia-en-Colombia)
 
 ## Problema
-<!-- Expliquen qué pasa, a quién le pasa y qué le ayudaría a resolverlo. -->
 En Tuluá y Cali, buscar arriendo se hace casi siempre por grupos de WhatsApp y Facebook Marketplace. Los anuncios llegan sin orden, sin filtros por presupuesto o servicios, sin reseñas confiables y sin ninguna verificación, así que es fácil perder tiempo, pagar más de la cuenta o caer en una estafa.
 
 Les pasa sobre todo a estudiantes de la UCEVA y la Universidad del Valle que llegan de otros municipios, y también a trabajadores, parejas y familias nuevas en la ciudad. Quien busca vivir con roomies tiene un problema adicional: no sabe si va a ser compatible con las personas que ya viven en la casa (orden, ruido, visitas) hasta que ya se mudó.
@@ -26,7 +23,6 @@ Les pasa sobre todo a estudiantes de la UCEVA y la Universidad del Valle que lle
 Les ayudaría tener un solo lugar donde poner su presupuesto, su punto de referencia y sus hábitos, y recibir pocas opciones comparadas con datos claros: precio, distancia, servicios, reseñas, alertas y qué tan compatible es la convivencia.
 
 ## Cómo funciona
-<!-- Cuenten qué ingresa la persona, qué hace la IA y qué resultado recibe. -->
 **Qué ingresa la persona**
 
 - Ciudad y punto de referencia (universidad o trabajo) y tipo de punto de referencia.
@@ -51,7 +47,6 @@ Todos los widgets de IA usan como única fuente el widget de texto **Base Habita
 Un Top 3 de viviendas con su puntaje explicado, el trayecto con enlace a Google Maps, la compatibilidad con los roomies, las alertas de las reseñas, un borrador de acuerdo de convivencia y un asesor para resolver dudas. Si el usuario no quiere roomies, los widgets de convivencia responden "No aplica".
 
 ## Prompts
-<!-- Copien exactamente las instrucciones de los widgets de IA e indiquen el nombre de cada widget. -->
 Los nombres entre corchetes, como [Base Habita], son referencias a otros widgets de la app. Todos los widgets de generación de texto usan Claude Sonnet de Amazon Bedrock con temperatura 0, para que la misma entrada dé el mismo resultado.
 
 Cómo diseñamos los prompts:
@@ -211,7 +206,6 @@ Mensaje inicial del asistente:
 ```
 
 ## Cómo probarla
-<!-- Escriban los pasos, incluyan una entrada que se pueda copiar y describan qué debería salir. -->
 1. Abran la app con el enlace de la sección **App en PartyRock**.
 2. Llenen las entradas con estos valores de prueba:
 
@@ -243,7 +237,6 @@ Frecuencia de Visitas que Aceptas: Ocasional
 Prueba extra: cambien **Quieres Vivir con Roomies** a `No`. Compatibilidad con Roomies y Acuerdo de Convivencia deben responder solo "No aplica".
 
 ## Capturas
-<!-- Suban las imágenes a capturas/ y enlácenlas desde aquí con rutas relativas, por ejemplo ![App en ejecución](capturas/demo.png). Usen datos de prueba. -->
 ![Entradas](capturas/entradas.png)
 
 ![Recomendador Top 3](capturas/recomendador.png)
@@ -255,5 +248,4 @@ Prueba extra: cambien **Quieres Vivir con Roomies** a `No`. Compatibilidad con R
 ![Acuerdo de Convivencia](capturas/acuerdo.png)
 
 ## Siguiente paso
-<!-- Escriban una mejora concreta que harían después del evento. -->
 Reemplazar los datos de ejemplo de Base Habita por viviendas reales de Tuluá y Cali en una base de datos, con un formulario para que los arrendadores publiquen y un registro de reseñas verificadas de inquilinos anteriores. Empezaríamos con 20 viviendas reales alrededor de la UCEVA y la sede de Univalle en Tuluá para validar la idea con estudiantes.
