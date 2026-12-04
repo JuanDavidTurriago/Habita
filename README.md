@@ -7,9 +7,9 @@ Habita
 
 ## Integrantes
 <!-- Una persona por línea: nombre — código del pasaporte del evento. Máximo cuatro personas. -->
-Javier Rubiales — 2459462
-Santiago Morales — 2380753
-Sebastian Cardona — 2459714
+Javier Rubiales — 2459462, 
+Santiago Morales — 2380753,
+Sebastian Cardona — 2459714,
 Juan David Turriago — 2477182
 
 ## App en PartyRock
